@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="adminDetails/src/main/java"/>
+	<classpathentry kind="src" path="adminDetails/src/test/java"/>
+	<classpathentry kind="src" path="chart/src/main/java"/>
+	<classpathentry kind="src" path="chart/src/test/java"/>
+	<classpathentry kind="src" path="eureka-consumer/src/main/java"/>
+	<classpathentry kind="src" path="eureka-consumer/src/test/java"/>
+	<classpathentry kind="src" path="eurekaserver/src/main/java"/>
+	<classpathentry kind="src" path="eurekaserver/src/test/java"/>
+	<classpathentry kind="src" path="Form/src/main/java"/>
+	<classpathentry kind="src" path="Form/src/test/java"/>
+	<classpathentry kind="src" path="LoginProducer/src/main/java"/>
+	<classpathentry kind="src" path="LoginProducer/src/test/java"/>
+	<classpathentry kind="src" path="Profile/src/main/java"/>
+	<classpathentry kind="src" path="Profile/src/test/java"/>
+	<classpathentry kind="src" path="teams/src/main/java"/>
+	<classpathentry kind="src" path="teams/src/test/java"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

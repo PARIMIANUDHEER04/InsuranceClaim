@@ -1,0 +1,83 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TeamsApplication",
+            "request": "launch",
+            "mainClass": "com.teams.TeamsApplication",
+            "projectName": "tempbackend"
+        },
+        {
+            "type": "java",
+            "name": "eurekaserver",
+            "request": "launch",
+            "mainClass": "com.example.eurekaserver.eurekaserver",
+            "projectName": "eurekaserver",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=49541 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=eurekaserver"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-AdminDetailsApplication<adminDetails>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.AdminDetailsApplication",
+            "projectName": "adminDetails",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=49690 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=adminDetails"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-TeamsApplication<teams>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.teams.TeamsApplication",
+            "projectName": "teams",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=49760 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=teams"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-EurekaConsumerApplication<eureka-consumer>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.EurekaConsumerApplication",
+            "projectName": "eureka-consumer",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=50019 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=eureka-consumer"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-LoginProducerApplication<LoginProducer>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.login.LoginProducerApplication",
+            "projectName": "LoginProducer",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=49544 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=LoginProducer"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ChartApplication<chart>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.piechart.ChartApplication",
+            "projectName": "chart",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-FormApplication<Form>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.form.FormApplication",
+            "projectName": "Form",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
