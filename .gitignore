@@ -1,5 +1,11 @@
-./node_modules
+# macOS metadata
+.DS_Store
+**/.DS_Store
 
-./target
-
-./bin
+# Dependencies & build outputs
+node_modules/
+**/node_modules/
+target/
+**/target/
+bin/
+**/bin/
